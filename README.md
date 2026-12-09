@@ -36,7 +36,7 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,rust,ts,java,cpp,c,postgres,fastapi,docker,kubernetes,linux,git" alt="Core Technologies" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,spark,kafka,dbt,react,tauri,html,css" alt="Frameworks & Tools" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,kafka,dotnet,kotlin,react,tauri,html,css" alt="Frameworks & Tools" />
 </p>
 
 <p align="center">
